@@ -99,7 +99,7 @@
 <body>
     <div class="container">
         <h1>Meme Maze 2 — Privacy Policy</h1>
-        <span class="date">Effective Date: August 29, 2026</span>
+        <span class="date">Effective Date: November 8, 2026</span>
 
         <p>This Privacy Policy explains how <strong>Meme Maze 2</strong> ("the application", "we", "our") handles information when you install, play, or interact with the game on Android devices.</p>
 
@@ -115,14 +115,15 @@
             <li><strong>Player Preferences:</strong> Sound effects (SFX), background music (BGM), and haptic feedback toggles.</li>
             <li><strong>Local Display Name:</strong> An optional player-entered name used solely for in-game UI presentation and player-initiated achievement sharing.</li>
         </ul>
-        <p><strong>Retention and Deletion:</strong> This data remains strictly on your device. You can erase all locally stored data at any time by selecting <strong>Settings → Reset Progress</strong> in the game, or by clearing app storage / uninstalling the app via your device's Android Settings.</p>
+        <p><strong>Retention and Deletion:</strong> This data remains strictly on your device. You can erase your progress, counters and player name at any time with <strong>Settings → Reset Progress</strong> (it asks for confirmation). Audio/haptic preferences and downloaded level packs are kept by Reset Progress; clearing app storage or uninstalling the app via Android Settings removes all locally stored data.</p>
+        <p><strong>Android backup:</strong> If you have enabled Android's own device backup, Android may include this app's local data in your Google account backup and restore it on a new device. That backup is handled by Google under your Android settings; the developer never receives it.</p>
 
         <h2>2. Offline Gameplay & Network Usage</h2>
         <h3>A. Offline-Playable Base Game</h3>
         <p>All 50 base-game levels, artwork, and audio files are bundled directly inside the installed application package. You can play the complete game from Level 1 to Level 50 without an active internet connection.</p>
 
         <h3>B. Optional Downloadable Level Packs</h3>
-        <p>The application includes an optional feature allowing players to check for and download supplemental, data-only level packs over encrypted HTTPS from the developer's public repository (<code>https://kumarrupesh1207.github.io</code>).</p>
+        <p>When the device is online, the application checks the developer's public repository (<code>https://kumarrupesh1207.github.io</code>) over encrypted HTTPS for supplemental, data-only level packs. A pack is downloaded automatically only after the player has completed the level immediately before it. Packs are not required to play the bundled game, and nothing is sent other than the file request itself.</p>
         <ul>
             <li><strong>Data-Only Content:</strong> Downloadable packs consist strictly of static JSON level coordinates. The game never downloads or executes remote executable code (no Dart, DEX, APK, or native libraries).</li>
             <li><strong>Cryptographic Verification:</strong> All remote manifests and packs are verified with Ed25519 digital signatures and SHA-256 integrity hashes before being accepted.</li>
@@ -143,15 +144,15 @@
         <h2>4. Device Features & Permissions</h2>
         <p>Meme Maze 2 declares only two Android permissions:</p>
         <ul>
-            <li><code>android.permission.VIBRATE</code>: Enables optional tactile haptic feedback during jumps, landings, and obstacle collisions. Can be toggled off at any time in Settings.</li>
-            <li><code>android.permission.INTERNET</code>: Used exclusively to fetch player-approved, data-only level pack files over HTTPS.</li>
+            <li><code>android.permission.VIBRATE</code>: Enables optional tactile haptic feedback when jumping and when the player is hit. Can be toggled off at any time in Settings.</li>
+            <li><code>android.permission.INTERNET</code>: Used exclusively to fetch signed, data-only level pack files over HTTPS.</li>
         </ul>
 
         <h2>5. Player-Initiated Sharing</h2>
         <p>When you tap the in-game Share button, Android opens the system share sheet with a short achievement message. You choose whether to share and which third-party application receives it. Meme Maze 2 receives no information regarding your chosen recipient or destination service.</p>
 
         <h2>6. Children's Privacy</h2>
-        <p>Meme Maze 2 is a family-friendly game. Because the application does not collect, store, or transmit personal data from any user, we do not knowingly collect personal information from children or adults.</p>
+        <p>Meme Maze 2 is intended for players aged 13 and over. Because the application does not collect or transmit personal data from any user, we do not knowingly collect personal information from children or adults.</p>
 
         <h2>7. Contact Information</h2>
         <p>If you have questions or concerns regarding this Privacy Policy, please contact us:</p>
